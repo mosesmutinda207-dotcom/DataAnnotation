@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataAnnotationAI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header>
+    <h1>DataAnnotationAI</h1>
+    <p>Professional AI Data Annotation Platform</p>
+</header>
+
+<main>
+    <section class="upload-section">
+        <h2>Upload Your Image</h2>
+
+        <input type="file" id="imageInput" accept="image/*">
+        <button onclick="uploadImage()">Upload Image</button>
+
+        <p id="status"></p>
+    </section>
+
+    <section class="workspace">
+        <h2>Annotation Workspace</h2>
+
+        <canvas id="annotationCanvas"></canvas>
+
+        <div class="tools">
+            <button onclick="selectTool('box')">Bounding Box</button>
+            <button onclick="selectTool('segment')">Segmentation</button>
+            <button onclick="exportJSON()">Export JSON</button>
+        </div>
+    </section>
+</main>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
